@@ -2,7 +2,7 @@
   "name": "colour_demosaicing",
   "package": "colour-demosaicing",
   "version": "1.0.0",
-  "title": "مكتبة colour_demosaicing — مكتبة colour_demosaicing للغة APL للغة APL",
+  "title": "مكتبة colour_demosaicing للغة APL",
   "description": "مكتبة colour_demosaicing للغة APL. كلمات عربية للغة APL تلف حزمة colour_demosaicing.",
   "entry": "colour_demosaicing_funcs.py",
   "license": "PSF-2.0",
